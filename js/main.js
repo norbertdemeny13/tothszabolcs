@@ -30,23 +30,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 const form = document.querySelector("[data-quote-form]");
-const BOOKING_EMAIL = "toth.szaby@yahoo.com";
 const WHATSAPP_PHONE = "40741770806";
-
-function selectedChannel() {
-  return form?.querySelector('input[name="channel"]:checked')?.value || "email";
-}
-
-function syncChannel() {
-  if (!form) return;
-  const channel = selectedChannel();
-  form.classList.toggle("is-whatsapp", channel === "whatsapp");
-  const email = form.querySelector('input[name="email"]');
-  if (email) email.required = channel === "email";
-  form.querySelectorAll("[data-channel-label]").forEach((label) => {
-    label.hidden = label.dataset.channelLabel !== channel;
-  });
-}
 
 function formatDate(value) {
   const [year, month, day] = String(value || "").split("-");
@@ -59,40 +43,25 @@ function bookingMessage() {
   const type = form.querySelector('select[name="eventType"]');
   const typeLabel = type && type.value ? type.selectedOptions[0].textContent.trim() : "";
   const name = [data.get("firstName"), data.get("lastName")].map((part) => String(part || "").trim()).filter(Boolean).join(" ");
-  const rows = [
-    window.t("form.mail.intro"),
-    "",
+  const details = [
     name && `${window.t("form.mail.name")}: ${name}`,
-    String(data.get("email") || "").trim() && `${window.t("form.email")}: ${String(data.get("email")).trim()}`,
     String(data.get("phone") || "").trim() && `${window.t("form.phone")}: ${String(data.get("phone")).trim()}`,
     formatDate(data.get("date")) && `${window.t("form.date")}: ${formatDate(data.get("date"))}`,
     typeLabel && `${window.t("form.type")}: ${typeLabel}`,
     String(data.get("location") || "").trim() && `${window.t("form.location")}: ${String(data.get("location")).trim()}`,
     String(data.get("message") || "").trim() && `${window.t("form.mail.note")}: ${String(data.get("message")).trim()}`,
-  ];
-  return rows.filter((row) => row !== false && row != null).join("\n");
+  ].filter(Boolean);
+  return [window.t("form.mail.intro"), "", ...details].join("\n");
 }
 
-function openBooking(channel, message) {
-  if (channel === "whatsapp") {
-    const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
-    const opened = window.open(url, "_blank", "noopener");
-    if (!opened) window.location.href = url;
-    return;
-  }
-
-  const subject = encodeURIComponent(window.t("form.mail.subject"));
-  const body = encodeURIComponent(message);
-  window.location.href = `mailto:${BOOKING_EMAIL}?subject=${subject}&body=${body}`;
+function openWhatsApp(message) {
+  const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
+  const opened = window.open(url, "_blank", "noopener");
+  if (!opened) window.location.href = url;
 }
-
-form?.addEventListener("change", (event) => {
-  if (event.target.name === "channel") syncChannel();
-});
 
 form?.addEventListener("submit", (event) => {
   event.preventDefault();
-  syncChannel();
   const fields = [...form.querySelectorAll("input, textarea, select")];
   let valid = true;
 
@@ -119,15 +88,11 @@ form?.addEventListener("submit", (event) => {
     return;
   }
 
-  const channel = selectedChannel();
-  openBooking(channel, bookingMessage());
+  openWhatsApp(bookingMessage());
   const note = form.querySelector("[data-form-note]");
   if (note) {
-    const key = channel === "whatsapp" ? "form.noteWhatsapp" : "form.noteEmail";
-    note.dataset.i18n = key;
-    note.textContent = window.t(key);
+    note.dataset.i18n = "form.noteWhatsapp";
+    note.textContent = window.t("form.noteWhatsapp");
     note.hidden = false;
   }
 });
-
-syncChannel();

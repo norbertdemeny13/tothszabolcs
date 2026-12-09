@@ -1,8 +1,8 @@
 const translations = {
   ro: {
-    "meta.title": "Tóth Szabolcs | Cântăreț la pian pentru evenimente private",
+    "meta.title": "Tóth Szabolcs | Muzică live pentru evenimente",
     "meta.description":
-      "Tóth Szabolcs cântă la pian și cu vocea la nunți, botezuri, petreceri private și seri de restaurant. Muzică live, rezervată pentru sărbătoarea ta.",
+      "Sunt Tóth Szabolcs și cânt live, cu voce și clape, la nunți, botezuri, petreceri private și baluri.",
     "privacy.title": "Politica de confidențialitate | Tóth Szabolcs",
     "terms.title": "Termeni de utilizare | Tóth Szabolcs",
     "lang.label": "Limbă",
@@ -16,13 +16,12 @@ const translations = {
     "nav.events": "Evenimente",
     "nav.book": "Rezervă",
     "header.call": "Sună pe WhatsApp, 0741 770 806",
-    "hero.title": "Muzică live. Emoții împărtășite.",
+    "hero.title": "Muzică live pentru evenimentul tău",
     "hero.lede":
-      "Tóth Szabolcs – pian și voce live, melodii cunoscute și momente care aduc oamenii împreună.",
-    "hero.list": "Nunți · Botezuri · Evenimente private · Baluri",
-    "hero.book": "Rezervă o dată",
+      "Sunt Tóth Szabolcs și cânt live, cu voce și clape, la nunți, botezuri, petreceri private și baluri. Pregătesc repertoriul împreună cu tine și adaptez muzica pe parcursul serii, de la întâmpinarea invitaților până la dans.",
+    "hero.book": "Verifică disponibilitatea",
     "video.title": "Urmărește videoclipul demo!",
-    "video.alt": "Prim-plan cu clapele unui pian",
+    "video.alt": "Prim-plan cu clapele",
     "video.play": "Redă videoclipul demo",
     "video.empty": "Videoclipul demo va apărea aici în curând.",
     "video.iframe": "Videoclip demo",
@@ -41,14 +40,12 @@ const translations = {
     "review.3.signoff": "Cu drag, Cosmin și Rebeca.”",
     "review.3.by": "Cosmin și Rebeca",
     "review.3.source": "Scrisoare de mulțumire scrisă de miri",
-    "about.alt": "Tóth Szabolcs cântă la pian și la microfon",
-    "about.title": "Despre Tóth Szabolcs",
-    "about.p1": "Bună, sunt Szabolcs. Cânt cu vocea și la pian la sărbători private, de unul singur.",
+    "about.alt": "Tóth Szabolcs cântă la clape și la microfon",
+    "about.title": "Despre mine",
+    "about.p1":
+      "Sunt Tóth Szabolcs, muzician pentru evenimente. Îmi place să aleg muzica în funcție de moment. La primirea invitaților și în timpul mesei cânt la un volum care lasă loc conversației, iar când începe petrecerea trec la melodii de dans și la piese pe care invitații le pot cânta împreună.",
     "about.p2":
-      "Un toast de nuntă, masa de botez, o zi de naștere acasă, o seară la restaurant: treaba e aceeași. Pian și voce live, pe măsura oamenilor din fața mea. Mai încet când se vorbește. Mai plin când vor să cânte.",
-    "about.p3":
-      "Vin cu claviatura sau cânt la pianul din locație, mă instalez fără aparatură de scenă și construiesc programul în jurul ocaziei. Piese cunoscute, melodii pe care invitații le știu și piesele anume pe care le vreți la intrare, la binecuvântare sau la primul dans.",
-    "about.p4": "Spune-mi data, sala și atmosfera pe care o vrei. De acolo mă ocup eu.",
+      "Dacă ai o melodie preferată pentru intrare, primul dans sau un alt moment important, o putem stabili din timp. Spune-mi data, locația și ce fel de eveniment pregătești, iar de acolo discutăm detaliile.",
     "events.eyebrow": "De la ceremonie până la ultima melodie",
     "events.title": "Evenimente private la care cânt",
     "events.intro":
@@ -68,13 +65,13 @@ const translations = {
     "events.restaurant.alt": "O sală de restaurant pregătită pentru servire",
     "events.restaurant.title": "Cântat la restaurant",
     "events.restaurant.body":
-      "Seturi de seară pentru săli de mese. Pian și voce care stau bine cu conversația, cu loc pentru o piesă când sala ascultă.",
+      "Seturi de seară pentru săli de mese. Clape și voce care stau bine cu conversația, cu loc pentru o piesă când sala ascultă.",
     "process.eyebrow": "Îngrijit, punctual, ușor de lucrat împreună",
     "process.title": "Așa decurge colaborarea",
     "process.1.title": "Cere o ofertă",
     "process.1.body": "Trimite data, locul și tipul evenimentului. O propoziție despre atmosferă e de ajuns ca să începem.",
     "process.2.title": "Stabilim o scurtă discuție",
-    "process.2.body": "Vorbim la telefon, prin mesaj sau pe email. Cum îți e mai ușor.",
+    "process.2.body": "Vorbim la telefon sau prin mesaj. Cum îți e mai ușor.",
     "process.3.title": "Confirmăm data",
     "process.3.body": "Îți trimit un acord scurt, cu orele, melodiile care contează și ce am nevoie la fața locului.",
     "process.4.title": "După ce semnăm amândoi, trimiți avansul și ești rezervat",
@@ -104,8 +101,7 @@ const translations = {
     "form.channel": "Cum trimiți cererea?",
     "form.channel.email": "Email",
     "form.channel.whatsapp": "WhatsApp",
-    "form.channel.hint":
-      "Emailul ajunge la toth.szaby@yahoo.com. WhatsApp deschide un mesaj gata scris către 0741 770 806.",
+    "form.channel.hint": "WhatsApp deschide un mesaj gata scris către 0741 770 806.",
     "form.submitEmail": "Trimite pe email",
     "form.submitWhatsapp": "Trimite pe WhatsApp",
     "form.mail.subject": "Cerere de ofertă – Tóth Szabolcs",
@@ -118,7 +114,7 @@ const translations = {
       "S-a deschis WhatsApp, cu mesajul deja scris către 0741 770 806. Apasă Trimite.",
     "error.required": "Acest câmp este obligatoriu.",
     "error.email": "Introdu o adresă de email validă.",
-    "footer.tagline": "Cântăreț la pian pentru nunți, botezuri și evenimente private",
+    "footer.tagline": "Tóth Szabolcs | Muzică live pentru evenimente",
     "footer.top": "Înapoi sus",
     "footer.copy": "© 2026",
     "footer.rights": "Tóth Szabolcs. Toate drepturile rezervate.",
@@ -130,7 +126,7 @@ const translations = {
       "Aceasta este o politică de început pentru site-ul de previzualizare. Înlocuiește-o cu politica pe care o folosești înainte să colectezi datele oaspeților.",
     "privacy.collect.h": "Ce colectează această previzualizare",
     "privacy.collect.p":
-      "Formularul nu salvează datele pe un server. Căutarea locației trimite numele locului către OpenStreetMap ca să propună adresa, iar pinul se arată pe Google Maps. La trimitere se deschide emailul tău către toth.szaby@yahoo.com sau WhatsApp către 0741 770 806, cu mesajul deja scris. Cererea pleacă doar când apeși Trimite.",
+      "Formularul nu salvează datele pe un server. Căutarea locației trimite numele locului către OpenStreetMap ca să propună adresa, iar pinul se arată pe Google Maps. La trimitere se deschide WhatsApp către 0741 770 806, cu mesajul deja scris. Cererea pleacă doar când apeși Trimite.",
     "privacy.live.h": "Când site-ul este public",
     "privacy.live.p":
       "Dacă mai târziu trimiți cererile pe email sau le stochezi printr-un serviciu de formulare, spune vizitatorilor:",
@@ -144,18 +140,18 @@ const translations = {
     "terms.intro": "Aceasta este o pagină de început. Verific-o înainte să primești rezervări reale.",
     "terms.site.h": "Site-ul",
     "terms.site.p":
-      "Paginile descriu concerte live de pian și voce pentru evenimente private. Datele nu sunt rezervate până când ambele părți confirmă în scris și se primește avansul cerut.",
+      "Paginile descriu concerte live de clape și voce pentru evenimente private. Datele nu sunt rezervate până când ambele părți confirmă în scris și se primește avansul cerut.",
     "terms.enquiry.h": "Cereri",
     "terms.enquiry.p":
-      "Trimiterea formularului deschide un email sau un mesaj WhatsApp gata scris. Nu este o rezervare până când data nu este confirmată.",
+      "Trimiterea formularului deschide un mesaj WhatsApp gata scris. Nu este o rezervare până când data nu este confirmată.",
     "terms.photos.h": "Fotografii și recenzii",
     "terms.photos.p":
       "Fotografiile din această previzualizare sunt imagini de umplutură. Citatele din secțiunea de recenzii sunt exemple de așezare. Înlocuiește-le cu materialul artistului înainte de publicare.",
   },
   hu: {
-    "meta.title": "Tóth Szabolcs | Zongorás énekes zártkörű eseményekre",
+    "meta.title": "Tóth Szabolcs | Élő zene rendezvényekre",
     "meta.description":
-      "Tóth Szabolcs zongorázik és énekel esküvőkön, keresztelőkön, zártkörű ünnepeken és éttermi estéken. Élő zene, az alkalmadra foglalva.",
+      "Tóth Szabolcs vagyok, és élőben énekelek, billentyűn játszom esküvőkön, keresztelőkön, zártkörű ünnepeken és bálokon.",
     "privacy.title": "Adatvédelmi tájékoztató | Tóth Szabolcs",
     "terms.title": "Felhasználási feltételek | Tóth Szabolcs",
     "lang.label": "Nyelv",
@@ -169,13 +165,12 @@ const translations = {
     "nav.events": "Események",
     "nav.book": "Foglalás",
     "header.call": "Hívás WhatsAppon, 0741 770 806",
-    "hero.title": "Élő zene. Felejthetetlen pillanatok.",
+    "hero.title": "Élő zene a rendezvényedre",
     "hero.lede":
-      "Tóth Szabolcs – élő zongora és ének, ismert dalok és pillanatok, amelyek összehozzák az embereket.",
-    "hero.list": "Esküvők · Keresztelők · Private rendezvények · Bálok",
-    "hero.book": "Foglalj egy dátumot",
+      "Tóth Szabolcs vagyok, és élőben énekelek, billentyűn játszom esküvőkön, keresztelőkön, zártkörű ünnepeken és bálokon. A repertoárt veled együtt állítom össze, és a zenét az este folyamán is igazítom, a vendégek fogadásától a táncig.",
+    "hero.book": "Nézd meg, szabad-e a dátum",
     "video.title": "Nézd meg a bemutató videót!",
-    "video.alt": "Közelkép egy zongora billentyűiről",
+    "video.alt": "Közelkép a billentyűkről",
     "video.play": "Bemutató videó lejátszása",
     "video.empty": "A bemutató videó hamarosan itt lesz.",
     "video.iframe": "Bemutató videó",
@@ -194,14 +189,12 @@ const translations = {
     "review.3.signoff": "Cu drag, Cosmin și Rebeca.”",
     "review.3.by": "Cosmin și Rebeca",
     "review.3.source": "Kézzel írt köszönőlevél az ifjú pártól",
-    "about.alt": "Tóth Szabolcs zongorázik és énekel",
-    "about.title": "Tóth Szabolcsról",
-    "about.p1": "Szia, Szabolcs vagyok. Egyedül énekelek és zongorázom zártkörű ünnepeken.",
+    "about.alt": "Tóth Szabolcs billentyűn játszik és énekel",
+    "about.title": "Rólam",
+    "about.p1":
+      "Tóth Szabolcs vagyok, rendezvényzenész. Szeretem a zenét a pillanathoz választani. A vendégek fogadásakor és vacsora közben olyan hangerőn játszom, ami helyet hagy a beszélgetésnek, amikor pedig kezdődik a mulatság, táncdalokra és közös éneklésre váltok.",
     "about.p2":
-      "Egy esküvői köszöntő, a keresztelői ebéd, egy születésnap otthon, egy este az étteremben: a feladat ugyanaz. Élő zongora és ének, a velem szemben ülőkhöz igazítva. Halkabban, amikor beszélgetnek. Teltebben, amikor énekelni szeretnének.",
-    "about.p3":
-      "Billentyűzetet viszek, vagy a helyszíni zongorán játszom, színpadi technika nélkül állok be, és a műsort az alkalomhoz építem. Ismert dalok, amelyeket a vendégek tudnak, és a konkrét számok, amelyeket a bevonuláshoz, az áldáshoz vagy az első tánchoz kértek.",
-    "about.p4": "Írd meg a dátumot, a termet és a hangulatot. Onnantól én viszem.",
+      "Ha van egy kedvenc dalod a bevonuláshoz, az első tánchoz vagy egy másik fontos pillanathoz, azt előre megbeszélhetjük. Írd meg a dátumot, a helyszínt és hogy milyen eseményt készítesz, és onnan egyeztetjük a részleteket.",
     "events.eyebrow": "A szertartástól az utolsó dalig",
     "events.title": "Zártkörű események, amelyeken játszom",
     "events.intro":
@@ -221,13 +214,13 @@ const translations = {
     "events.restaurant.alt": "Étterem, terítve a szervizre",
     "events.restaurant.title": "Éttermi éneklés",
     "events.restaurant.body":
-      "Esti szettek éttermeknek. Zongora és ének, amely együtt él a beszélgetéssel, és van helye egy dalnak, amikor a terem figyel.",
+      "Esti szettek éttermeknek. Billentyű és ének, amely együtt él a beszélgetéssel, és van helye egy dalnak, amikor a terem figyel.",
     "process.eyebrow": "Ápolt, pontos, könnyű vele dolgozni",
     "process.title": "Így működik a foglalás",
     "process.1.title": "Kérj ajánlatot",
     "process.1.body": "Küldd el a dátumot, a helyszínt és az esemény típusát. Egy mondat a hangulatról elég a kezdéshez.",
     "process.2.title": "Egyeztessünk egy rövid beszélgetést",
-    "process.2.body": "Telefonon, üzenetben vagy e-mailben. Ahogy neked a legkényelmesebb.",
+    "process.2.body": "Telefonon vagy üzenetben. Ahogy neked a legkényelmesebb.",
     "process.3.title": "Erősítsük meg a dátumot",
     "process.3.body": "Küldök egy rövid megállapodást az időpontokkal, a fontos dalokkal és azzal, amire a helyszínen szükségem van.",
     "process.4.title": "Miután mindketten aláírjuk, elküldöd az előleget, és foglalt vagy",
@@ -257,8 +250,7 @@ const translations = {
     "form.channel": "Hogyan küldöd a kérést?",
     "form.channel.email": "E-mail",
     "form.channel.whatsapp": "WhatsApp",
-    "form.channel.hint":
-      "Az e-mail a toth.szaby@yahoo.com címre megy. A WhatsApp egy kész üzenetet nyit a 0741 770 806 számra.",
+    "form.channel.hint": "A WhatsApp egy kész üzenetet nyit a 0741 770 806 számra.",
     "form.submitEmail": "Küldés e-mailben",
     "form.submitWhatsapp": "Küldés WhatsAppon",
     "form.mail.subject": "Ajánlatkérés – Tóth Szabolcs",
@@ -271,7 +263,7 @@ const translations = {
       "Megnyílt a WhatsApp, az üzenet a 0741 770 806 számra készen áll. Nyomd meg a Küldést.",
     "error.required": "Ez a mező kötelező.",
     "error.email": "Adj meg egy érvényes e-mail-címet.",
-    "footer.tagline": "Zongorás énekes esküvőkre, keresztelőkre és zártkörű eseményekre",
+    "footer.tagline": "Tóth Szabolcs | Élő zene rendezvényekre",
     "footer.top": "Vissza az oldal tetejére",
     "footer.copy": "© 2026",
     "footer.rights": "Tóth Szabolcs. Minden jog fenntartva.",
@@ -283,7 +275,7 @@ const translations = {
       "Ez egy kezdő szöveg az előnézeti oldalhoz. Cseréld le a valódi tájékoztatóra, mielőtt vendégadatokat gyűjtesz.",
     "privacy.collect.h": "Mit gyűjt ez az előnézet",
     "privacy.collect.p":
-      "Az űrlap nem ment adatot szerverre. A helyszín keresése a beírt nevet az OpenStreetMapnek küldi, hogy címet javasoljon, a pontot pedig a Google Maps mutatja. Küldéskor megnyílik az e-mail a toth.szaby@yahoo.com címre, vagy a WhatsApp a 0741 770 806 számra, az üzenet már megírva. A kérés csak a Küldés megnyomása után indul el.",
+      "Az űrlap nem ment adatot szerverre. A helyszín keresése a beírt nevet az OpenStreetMapnek küldi, hogy címet javasoljon, a pontot pedig a Google Maps mutatja. Küldéskor megnyílik a WhatsApp a 0741 770 806 számra, az üzenet már megírva. A kérés csak a Küldés megnyomása után indul el.",
     "privacy.live.h": "Amikor az oldal éles lesz",
     "privacy.live.p":
       "Ha később e-mailben kapod a megkereséseket, vagy egy űrlapszolgáltatás tárolja őket, mondd el a látogatóknak:",
@@ -297,10 +289,10 @@ const translations = {
     "terms.intro": "Ez egy kezdő oldal. Nézesd át, mielőtt valódi foglalásokat fogadsz.",
     "terms.site.h": "Az oldal",
     "terms.site.p":
-      "Az oldalak élő zongorát és éneket írnak le zártkörű eseményekre. A dátum addig nincs lefoglalva, amíg mindkét fél írásban nem erősíti meg, és a kért előleg be nem érkezik.",
+      "Az oldalak élő billentyűt és éneket írnak le zártkörű eseményekre. A dátum addig nincs lefoglalva, amíg mindkét fél írásban nem erősíti meg, és a kért előleg be nem érkezik.",
     "terms.enquiry.h": "Megkeresések",
     "terms.enquiry.p":
-      "Az űrlap elküldése egy kész e-mailt vagy WhatsApp-üzenetet nyit meg. A dátum csak a visszaigazolás után foglalt.",
+      "Az űrlap elküldése egy kész WhatsApp-üzenetet nyit meg. A dátum csak a visszaigazolás után foglalt.",
     "terms.photos.h": "Fotók és vélemények",
     "terms.photos.p":
       "A fotók helykitöltők. A vélemények példák az elrendezéshez. Publikálás előtt cseréld őket a saját anyagodra.",

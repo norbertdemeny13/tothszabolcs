@@ -391,18 +391,9 @@ p {
   border: 1px solid var(--line);
 }
 
-.video-wide {
-  aspect-ratio: 816 / 464;
-  object-fit: contain;
-}
-
-.video-portraits {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-}
-
-.video-portraits video {
+.video-grid .video-final {
+  width: min(420px, 100%);
+  margin-inline: auto;
   aspect-ratio: 9 / 16;
   object-fit: contain;
 }
@@ -1157,15 +1148,6 @@ p {
 
   .hero .btn {
     margin-top: 22px;
-  }
-
-  .video-portraits {
-    grid-template-columns: 1fr;
-  }
-
-  .video-portraits video {
-    width: min(420px, 100%);
-    margin-inline: auto;
   }
 
   .review-grid,
