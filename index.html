@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="meta.title">Tóth Szabolcs | Cântăreț la pian pentru evenimente private</title>
+    <meta
+      name="description"
+      data-i18n-content="meta.description"
+      content="Tóth Szabolcs cântă la pian și cu vocea la nunți, botezuri, petreceri private și seri de restaurant. Muzică live, rezervată pentru sărbătoarea ta."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-i18n-title="meta.title">
+    <a class="skip" href="#home" data-i18n="skip">Sari la conținut</a>
+
+    <header class="site-header" data-header>
+      <a class="logo" href="#home" data-i18n-aria="logo.home" aria-label="Tóth Szabolcs, pagina principală">
+        <img src="images/logorounded.png" alt="" width="1254" height="1254" />
+      </a>
+      <nav class="nav" id="site-nav" data-nav>
+        <a href="#home" data-i18n="nav.home">Acasă</a>
+        <a href="#about" data-i18n="nav.about">Despre</a>
+        <a href="#video" data-i18n="nav.video">Video</a>
+        <a href="#reviews" data-i18n="nav.reviews">Recenzii</a>
+        <a href="#events" data-i18n="nav.events">Evenimente</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a class="btn btn-blue" href="#contact" data-i18n="nav.book">Rezervă</a>
+      </nav>
+      <a class="header-phone" href="https://wa.me/40741770806" target="_blank" rel="noopener noreferrer" data-i18n-aria="header.call" aria-label="Sună pe WhatsApp, 0741 770 806">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3zm5.2 12.7c-.2.6-1.2 1.1-1.7 1.2-.4.1-.9.2-2.9-.6-2.4-1-4-3.4-4.1-3.6-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .8 2.1.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.3.1 1.6.8 1.9.9.3.2.5.2.6.3.1.2.1.8-.1 1.4z"/></svg>
+        <span>0741 770 806</span>
+      </a>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.label" aria-label="Limbă">
+        <button type="button" data-lang="ro" aria-pressed="true">RO</button>
+        <button type="button" data-lang="hu" aria-pressed="false">HU</button>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" data-i18n-aria="menu" aria-label="Meniu">
+        <span></span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-card">
+          <h1 id="hero-title" data-i18n="hero.title">Muzică live. Emoții împărtășite.</h1>
+          <p class="lede" data-i18n="hero.lede">
+            Tóth Szabolcs – pian și voce live, melodii cunoscute și momente care aduc oamenii împreună.
+          </p>
+          <p data-i18n="hero.list">Nunți · Botezuri · Evenimente private · Baluri</p>
+          <a class="btn btn-outline" href="#contact" data-i18n="hero.book">Rezervă o dată</a>
+        </div>
+      </section>
+
+      <section class="section video-section" id="video" aria-labelledby="video-title">
+        <h2 id="video-title" data-i18n="video.title">Urmărește videoclipul demo!</h2>
+        <div class="video-grid">
+          <video class="video-wide" controls playsinline preload="metadata" poster="images/poster-1.jpg" src="landscape.mp4" data-i18n-aria="video.iframe" aria-label="Videoclip demo"></video>
+          <div class="video-portraits">
+            <video controls playsinline preload="metadata" poster="images/poster-2.jpg" src="WhatsApp Video 2026-12-09 at 14.22.08.mp4" data-i18n-aria="video.iframe" aria-label="Videoclip demo"></video>
+            <video controls playsinline preload="none" poster="images/poster-3.jpg" src="WhatsApp Video 2026-12-09 at 14.27.48.mp4" data-i18n-aria="video.iframe" aria-label="Videoclip demo"></video>
+            <video controls playsinline preload="metadata" poster="images/poster-4.jpg" src="WhatsApp Video 2026-12-09 at 14.30.11.mp4" data-i18n-aria="video.iframe" aria-label="Videoclip demo"></video>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="container">
+          <h2 id="reviews-title" data-i18n="reviews.title">Recenzii</h2>
+          <p class="section-note" data-i18n="reviews.note">Mesaje primite de la clienți.</p>
+          <div class="review-grid">
+            <article class="review-card">
+              <blockquote>
+                <p data-i18n="review.1.body">„Vă mulțumim din suflet pentru cuvintele frumoase și pentru atmosfera minunată pe care ați creat-o! Ați făcut ca ziua noastră să fie cu adevărat de neuitat și ne bucurăm enorm că ne-ați fost alături! Vă îmbrățișăm cu drag! ❤️🎶”</p>
+              </blockquote>
+              <footer class="review-meta">
+                <p class="by" data-i18n="review.1.by">Cosmin Cioloca</p>
+                <p class="review-source" data-i18n="review.1.source">Comentariu pe rețelele sociale</p>
+              </footer>
+            </article>
+            <article class="review-card">
+              <blockquote>
+                <p data-i18n="review.2.body">„Ați fost minunați, ca de obicei! Ne face mare plăcere când mergem la vreo nuntă și cântați voi! Ne aducem mereu aminte de ce atmosferă ați făcut și la noi! 😘🤗”</p>
+              </blockquote>
+              <footer class="review-meta">
+                <p class="by" data-i18n="review.2.by">Roxana Pop</p>
+                <p class="review-source" data-i18n="review.2.source">Comentariu pe rețelele sociale</p>
+              </footer>
+            </article>
+            <article class="review-card">
+              <blockquote>
+                <p data-i18n="review.3.body">„Vă mulțumim enorm pentru toată energia, talentul și munca voastră de la nunta noastră! Ați fost absolut extraordinari și ați transformat petrecerea noastră într-o noapte de neuitat.</p>
+                <p class="review-signoff" data-i18n="review.3.signoff">Cu drag, Cosmin și Rebeca.”</p>
+              </blockquote>
+              <footer class="review-meta">
+                <p class="by" data-i18n="review.3.by">Cosmin și Rebeca</p>
+                <p class="review-source" data-i18n="review.3.source">Scrisoare de mulțumire scrisă de miri</p>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <img src="aboutme.jpeg" data-i18n-alt="about.alt" alt="Tóth Szabolcs cântă la pian și la microfon" />
+          <div>
+            <h2 id="about-title" data-i18n="about.title">Despre Tóth Szabolcs</h2>
+            <p data-i18n="about.p1">Bună, sunt Szabolcs. Cânt cu vocea și la pian la sărbători private, de unul singur.</p>
+            <p data-i18n="about.p2">
+              Un toast de nuntă, masa de botez, o zi de naștere acasă, o seară la restaurant: treaba e aceeași. Pian și voce live, pe măsura oamenilor din fața mea. Mai încet când se vorbește. Mai plin când vor să cânte.
+            </p>
+            <p data-i18n="about.p3">
+              Vin cu claviatura sau cânt la pianul din locație, mă instalez fără aparatură de scenă și construiesc programul în jurul ocaziei. Piese cunoscute, melodii pe care invitații le știu și piesele anume pe care le vreți la intrare, la binecuvântare sau la primul dans.
+            </p>
+            <p data-i18n="about.p4">Spune-mi data, sala și atmosfera pe care o vrei. De acolo mă ocup eu.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section events" id="events" aria-labelledby="events-title">
+        <div class="events-bg" aria-hidden="true"></div>
+        <div class="container-wide">
+          <p class="eyebrow" data-i18n="events.eyebrow">De la ceremonie până la ultima melodie</p>
+          <h2 id="events-title" data-i18n="events.title">Evenimente private la care cânt</h2>
+          <p class="intro" data-i18n="events.intro">
+            Mă cheamă cei care vor un singur muzician care să țină o sală, fie că după-amiaza e oficială, fie că seara se umple de cereri.
+          </p>
+          <div class="event-grid">
+            <article>
+              <img src="images/wedding.jpg" data-i18n-alt="events.wedding.alt" alt="Un cuplu la nuntă, cu buchetul în mână" />
+              <h3 data-i18n="events.wedding.title">Nunți</h3>
+              <p data-i18n="events.wedding.body">
+                Ceremonie, cocktail, cină și dans. Preludiu cât sosesc invitații, melodiile alese pentru slujbă și un program de recepție care poate rămâne elegant sau se deschide în cântece împreună.
+              </p>
+            </article>
+            <article>
+              <img src="images/church.jpg" data-i18n-alt="events.christening.alt" alt="Interior de biserică, cu cristelniță și vitralii" />
+              <h3 data-i18n="events.christening.title">Botezuri</h3>
+              <p data-i18n="events.christening.body">
+                Muzică pentru slujbă și pentru masa de familie de după. Imnuri și piese liniștite cât se așază lumea, apoi melodii mai calde când începe masa.
+              </p>
+            </article>
+            <article>
+              <img src="images/party.jpg" data-i18n-alt="events.party.alt" alt="Invitați care ridică paharul la o masă de sărbătoare" />
+              <h3 data-i18n="events.party.title">Petreceri private</h3>
+              <p data-i18n="events.party.body">
+                Zile de naștere, aniversări și petreceri acasă. Urmez gazda: fundal la masă, apoi melodiile care ridică lumea după tort.
+              </p>
+            </article>
+            <article>
+              <img src="images/restaurant.jpg" data-i18n-alt="events.restaurant.alt" alt="O sală de restaurant pregătită pentru servire" />
+              <h3 data-i18n="events.restaurant.title">Cântat la restaurant</h3>
+              <p data-i18n="events.restaurant.body">
+                Seturi de seară pentru săli de mese. Pian și voce care stau bine cu conversația, cu loc pentru o piesă când sala ascultă.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="process-bg" aria-hidden="true"></div>
+        <div class="container">
+          <p class="eyebrow" data-i18n="process.eyebrow">Îngrijit, punctual, ușor de lucrat împreună</p>
+          <h2 id="process-title" data-i18n="process.title">Așa decurge colaborarea</h2>
+          <div class="steps">
+            <article class="step">
+              <div class="num">01</div>
+              <h3 data-i18n="process.1.title">Cere o ofertă</h3>
+              <p data-i18n="process.1.body">Trimite data, locul și tipul evenimentului. O propoziție despre atmosferă e de ajuns ca să începem.</p>
+            </article>
+            <article class="step">
+              <div class="num">02</div>
+              <h3 data-i18n="process.2.title">Stabilim o scurtă discuție</h3>
+              <p data-i18n="process.2.body">Vorbim la telefon, prin mesaj sau pe email. Cum îți e mai ușor.</p>
+            </article>
+            <article class="step">
+              <div class="num">03</div>
+              <h3 data-i18n="process.3.title">Confirmăm data</h3>
+              <p data-i18n="process.3.body">Îți trimit un acord scurt, cu orele, melodiile care contează și ce am nevoie la fața locului.</p>
+            </article>
+            <article class="step">
+              <div class="num">04</div>
+              <h3 data-i18n="process.4.title">După ce semnăm amândoi, trimiți avansul și ești rezervat</h3>
+              <p data-i18n="process.4.body">Data rămâne blocată. Apoi potrivim muzica ca ziua să fie a voastră.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quote" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title" data-i18n="form.title">Cere o ofertă</h2>
+          <form class="quote-form" data-quote-form novalidate>
+            <div class="field">
+              <label>
+                <span><span data-i18n="form.first">Prenume</span> <span class="req">*</span></span>
+                <input name="firstName" type="text" autocomplete="given-name" data-i18n-placeholder="form.first" placeholder="Prenume" required />
+              </label>
+              <p class="field-error"></p>
+            </div>
+            <div class="field">
+              <label>
+                <span data-i18n="form.last">Nume</span>
+                <input name="lastName" type="text" autocomplete="family-name" data-i18n-placeholder="form.last" placeholder="Nume" />
+              </label>
+            </div>
+            <div class="field">
+              <label>
+                <span><span data-i18n="form.email">Email</span> <span class="req" data-email-req>*</span></span>
+                <input name="email" type="email" autocomplete="email" data-i18n-placeholder="form.email" placeholder="Email" required />
+              </label>
+              <p class="field-error"></p>
+            </div>
+            <div class="field">
+              <label>
+                <span data-i18n="form.phone">Telefon</span>
+                <input name="phone" type="tel" autocomplete="tel" data-i18n-placeholder="form.phone" placeholder="Telefon" />
+              </label>
+            </div>
+            <div class="field">
+              <label>
+                <span data-i18n="form.date">Data evenimentului</span>
+                <input name="date" type="date" />
+              </label>
+            </div>
+            <div class="field">
+              <label>
+                <span data-i18n="form.type">Tipul evenimentului</span>
+                <select name="eventType">
+                  <option value="" data-i18n="form.type.empty">Alege un eveniment</option>
+                  <option value="wedding" data-i18n="form.type.wedding">Nuntă</option>
+                  <option value="christening" data-i18n="form.type.christening">Botez</option>
+                  <option value="party" data-i18n="form.type.party">Petrecere privată</option>
+                  <option value="restaurant" data-i18n="form.type.restaurant">Cântat la restaurant</option>
+                  <option value="other" data-i18n="form.type.other">Altceva</option>
+                </select>
+              </label>
+            </div>
+            <div class="field location-field">
+              <label for="event-location">
+                <span data-i18n="form.location">Locația evenimentului</span>
+              </label>
+              <div class="location-combo">
+                <input
+                  id="event-location"
+                  name="location"
+                  type="text"
+                  role="combobox"
+                  aria-autocomplete="list"
+                  aria-expanded="false"
+                  aria-controls="location-results"
+                  autocomplete="off"
+                  data-i18n-placeholder="form.locationPh"
+                  placeholder="Caută sala, restaurantul sau adresa"
+                />
+                <ul id="location-results" class="location-results" role="listbox" hidden></ul>
+              </div>
+              <p class="location-hint" data-i18n="form.locationHint">Scrie locul și alege adresa din listă. Poți și să o scrii direct.</p>
+              <div class="location-map" hidden>
+                <iframe title="Hartă Google Maps" data-i18n-title="form.locationMapFrame" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" data-i18n="form.locationMap">Deschide în Google Maps</a>
+              </div>
+            </div>
+            <div class="field">
+              <label>
+                <span data-i18n="form.message">Cum te pot ajuta?</span>
+                <textarea name="message" data-i18n-placeholder="form.messagePh" placeholder="Spune-mi despre eveniment, program și melodiile care contează."></textarea>
+              </label>
+            </div>
+            <div class="field">
+              <label class="consent">
+                <input name="consent" type="checkbox" required />
+                <span><span data-i18n="form.consent">Sunt de acord să fiu contactat în legătură cu această cerere.</span> <span class="req">*</span></span>
+              </label>
+              <p class="field-error"></p>
+            </div>
+            <fieldset class="channel">
+              <legend><span data-i18n="form.channel">Cum trimiți cererea?</span> <span class="req">*</span></legend>
+              <div class="channel-options">
+                <label>
+                  <input type="radio" name="channel" value="email" checked />
+                  <span data-i18n="form.channel.email">Email</span>
+                </label>
+                <label>
+                  <input type="radio" name="channel" value="whatsapp" />
+                  <span data-i18n="form.channel.whatsapp">WhatsApp</span>
+                </label>
+              </div>
+              <p class="channel-hint" data-i18n="form.channel.hint">Emailul ajunge la toth.szaby@yahoo.com. WhatsApp deschide un mesaj gata scris către 0741 770 806.</p>
+            </fieldset>
+            <p class="form-note" data-form-note hidden></p>
+            <div class="form-actions">
+              <button class="btn btn-dark" type="submit">
+                <span data-i18n="form.submitEmail" data-channel-label="email">Trimite pe email</span>
+                <span data-i18n="form.submitWhatsapp" data-channel-label="whatsapp" hidden>Trimite pe WhatsApp</span>
+              </button>
+            </div>
+            <p class="fine-print"><a href="privacy.html" data-i18n="privacy.link">Politica de confidențialitate</a> | <a href="terms.html" data-i18n="terms.link">Termeni de utilizare</a></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="logo" href="#home" data-i18n-aria="footer.top" aria-label="Înapoi sus">
+        <img src="images/logorounded.png" alt="" width="1254" height="1254" />
+      </a>
+      <p data-i18n="footer.tagline">Cântăreț la pian pentru nunți, botezuri și evenimente private</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/toth.szabolcs3" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4V10c0-.6.4-1 1-1z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/toth_szabolcs1991/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 4.6A4.4 4.4 0 1 0 16.4 12 4.4 4.4 0 0 0 12 7.6zm5.7-.9a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1zM12 9.3A2.7 2.7 0 1 1 9.3 12 2.7 2.7 0 0 1 12 9.3z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@szaby1991" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h2.2a5.2 5.2 0 0 0 4.3 4.2v2.3a7.4 7.4 0 0 1-4.3-1.4v6.6a5.7 5.7 0 1 1-5.7-5.7c.3 0 .6 0 .9.1v2.5a3.2 3.2 0 1 0 2.3 3.1V3z"/></svg>
+        </a>
+        <a href="mailto:toth.szaby@yahoo.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L3.8 6.7h16.4L12 12.2z"/></svg>
+        </a>
+        <a href="https://wa.me/40741770806" target="_blank" rel="noopener noreferrer" data-i18n-aria="header.call" aria-label="Sună pe WhatsApp, 0741 770 806">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3zm5.2 12.7c-.2.6-1.2 1.1-1.7 1.2-.4.1-.9.2-2.9-.6-2.4-1-4-3.4-4.1-3.6-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .8 2.1.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.3.1 1.6.8 1.9.9.3.2.5.2.6.3.1.2.1.8-.1 1.4z"/></svg>
+        </a>
+      </div>
+      <p class="footer-contact">
+        <a href="mailto:toth.szaby@yahoo.com">toth.szaby@yahoo.com</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://wa.me/40741770806" target="_blank" rel="noopener noreferrer">0741 770 806</a>
+      </p>
+      <p data-i18n="footer.copy">© 2026</p>
+      <p data-i18n="footer.rights">Tóth Szabolcs. Toate drepturile rezervate.</p>
+      <p class="footer-links"><a href="privacy.html" data-i18n="privacy.link">Politica de confidențialitate</a> | <a href="terms.html" data-i18n="terms.link">Termeni de utilizare</a></p>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/location.js"></script>
+  </body>
+</html>
